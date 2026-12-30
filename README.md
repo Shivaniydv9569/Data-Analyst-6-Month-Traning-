@@ -1,30 +1,30 @@
-# August 2026: NumPy and Pandas
+# September 2026: Data Cleaning and Preprocessing
 
 | Day | Date | Topic |
 |---|---|---|
-| 28 | 2026-08-01 | [NumPy arrays](Day-028-2026-08-01.md) |
-| 29 | 2026-08-03 | [Array indexing and slicing](Day-029-2026-08-03.md) |
-| 30 | 2026-08-04 | [Array shapes and reshaping](Day-030-2026-08-04.md) |
-| 31 | 2026-08-05 | [Vectorized operations](Day-031-2026-08-05.md) |
-| 32 | 2026-08-06 | [Aggregation functions](Day-032-2026-08-06.md) |
-| 33 | 2026-08-07 | [Boolean masking](Day-033-2026-08-07.md) |
-| 34 | 2026-08-08 | [Missing values in arrays](Day-034-2026-08-08.md) |
-| 35 | 2026-08-10 | [Pandas Series](Day-035-2026-08-10.md) |
-| 36 | 2026-08-11 | [Pandas DataFrames](Day-036-2026-08-11.md) |
-| 37 | 2026-08-12 | [Reading CSV files](Day-037-2026-08-12.md) |
-| 38 | 2026-08-13 | [Exploring rows and columns](Day-038-2026-08-13.md) |
-| 39 | 2026-08-14 | [Selecting columns](Day-039-2026-08-14.md) |
-| 40 | 2026-08-15 | [Filtering records](Day-040-2026-08-15.md) |
-| 41 | 2026-08-17 | [Sorting values](Day-041-2026-08-17.md) |
-| 42 | 2026-08-18 | [GroupBy basics](Day-042-2026-08-18.md) |
-| 43 | 2026-08-19 | [Aggregations](Day-043-2026-08-19.md) |
-| 44 | 2026-08-20 | [Merging DataFrames](Day-044-2026-08-20.md) |
-| 45 | 2026-08-21 | [Concatenating tables](Day-045-2026-08-21.md) |
-| 46 | 2026-08-22 | [Pivot tables](Day-046-2026-08-22.md) |
-| 47 | 2026-08-24 | [Datetime columns](Day-047-2026-08-24.md) |
-| 48 | 2026-08-25 | [Exporting CSV](Day-048-2026-08-25.md) |
-| 49 | 2026-08-26 | [Data quality checks](Day-049-2026-08-26.md) |
-| 50 | 2026-08-27 | [Mini-analysis: sales data](Day-050-2026-08-27.md) |
-| 51 | 2026-08-28 | [Mini-analysis: student data](Day-051-2026-08-28.md) |
-| 52 | 2026-08-29 | [Review and exercises](Day-052-2026-08-29.md) |
-| 53 | 2026-08-31 | [NumPy arrays](Day-053-2026-08-31.md) |
+| 54 | 2026-09-01 | [Data profiling](Day-054-2026-09-01.md) |
+| 55 | 2026-09-02 | [Identifying null values](Day-055-2026-09-02.md) |
+| 56 | 2026-09-03 | [Dropping missing rows](Day-056-2026-09-03.md) |
+| 57 | 2026-09-04 | [Imputing missing values](Day-057-2026-09-04.md) |
+| 58 | 2026-09-05 | [Duplicate detection](Day-058-2026-09-05.md) |
+| 59 | 2026-09-07 | [Removing duplicates](Day-059-2026-09-07.md) |
+| 60 | 2026-09-08 | [Correcting data types](Day-060-2026-09-08.md) |
+| 61 | 2026-09-09 | [Standardizing text](Day-061-2026-09-09.md) |
+| 62 | 2026-09-10 | [Cleaning column names](Day-062-2026-09-10.md) |
+| 63 | 2026-09-11 | [Handling outliers](Day-063-2026-09-11.md) |
+| 64 | 2026-09-12 | [IQR method overview](Day-064-2026-09-12.md) |
+| 65 | 2026-09-14 | [Date parsing](Day-065-2026-09-14.md) |
+| 66 | 2026-09-15 | [Splitting columns](Day-066-2026-09-15.md) |
+| 67 | 2026-09-16 | [Combining columns](Day-067-2026-09-16.md) |
+| 68 | 2026-09-17 | [Mapping categories](Day-068-2026-09-17.md) |
+| 69 | 2026-09-18 | [Encoding categories](Day-069-2026-09-18.md) |
+| 70 | 2026-09-19 | [Normalizing numeric fields](Day-070-2026-09-19.md) |
+| 71 | 2026-09-21 | [Validating ranges](Day-071-2026-09-21.md) |
+| 72 | 2026-09-22 | [Cross-field validation](Day-072-2026-09-22.md) |
+| 73 | 2026-09-23 | [Merging raw files](Day-073-2026-09-23.md) |
+| 74 | 2026-09-24 | [Data transformation pipeline](Day-074-2026-09-24.md) |
+| 75 | 2026-09-25 | [Documenting cleaning steps](Day-075-2026-09-25.md) |
+| 76 | 2026-09-26 | [Before-and-after comparison](Day-076-2026-09-26.md) |
+| 77 | 2026-09-28 | [Mini-project: messy sales data](Day-077-2026-09-28.md) |
+| 78 | 2026-09-29 | [Quality review](Day-078-2026-09-29.md) |
+| 79 | 2026-09-30 | [Data profiling](Day-079-2026-09-30.md) |
