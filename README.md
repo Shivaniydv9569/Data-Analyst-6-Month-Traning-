@@ -1,29 +1,31 @@
-# November 2026: SQL and Power BI
+# December 2026: Spotify Dashboard Project
 
 | Day | Date | Topic |
 |---|---|---|
-| 107 | 2026-11-02 | [Database and SQL basics](Day-107-2026-11-02.md) |
-| 108 | 2026-11-03 | [SELECT statements](Day-108-2026-11-03.md) |
-| 109 | 2026-11-04 | [WHERE filters](Day-109-2026-11-04.md) |
-| 110 | 2026-11-05 | [ORDER BY](Day-110-2026-11-05.md) |
-| 111 | 2026-11-06 | [LIMIT and DISTINCT](Day-111-2026-11-06.md) |
-| 112 | 2026-11-07 | [Aggregate functions](Day-112-2026-11-07.md) |
-| 113 | 2026-11-09 | [GROUP BY](Day-113-2026-11-09.md) |
-| 114 | 2026-11-10 | [HAVING](Day-114-2026-11-10.md) |
-| 115 | 2026-11-11 | [INNER JOIN](Day-115-2026-11-11.md) |
-| 116 | 2026-11-12 | [LEFT JOIN](Day-116-2026-11-12.md) |
-| 117 | 2026-11-13 | [Subqueries](Day-117-2026-11-13.md) |
-| 118 | 2026-11-14 | [CASE expressions](Day-118-2026-11-14.md) |
-| 119 | 2026-11-16 | [NULL handling](Day-119-2026-11-16.md) |
-| 120 | 2026-11-17 | [Date functions](Day-120-2026-11-17.md) |
-| 121 | 2026-11-18 | [SQL practice: sales queries](Day-121-2026-11-18.md) |
-| 122 | 2026-11-19 | [SQL practice: user activity](Day-122-2026-11-19.md) |
-| 123 | 2026-11-20 | [Power BI interface](Day-123-2026-11-20.md) |
-| 124 | 2026-11-21 | [Importing data](Day-124-2026-11-21.md) |
-| 125 | 2026-11-23 | [Power Query transformations](Day-125-2026-11-23.md) |
-| 126 | 2026-11-24 | [Data model relationships](Day-126-2026-11-24.md) |
-| 127 | 2026-11-25 | [DAX measures introduction](Day-127-2026-11-25.md) |
-| 128 | 2026-11-26 | [KPI cards](Day-128-2026-11-26.md) |
-| 129 | 2026-11-27 | [Bar and line visuals](Day-129-2026-11-27.md) |
-| 130 | 2026-11-28 | [Slicers and filters](Day-130-2026-11-28.md) |
-| 131 | 2026-11-30 | [Report page design](Day-131-2026-11-30.md) |
+| 132 | 2026-12-01 | [Project scope and requirements](Day-132-2026-12-01.md) |
+| 133 | 2026-12-02 | [Defining dashboard metrics](Day-133-2026-12-02.md) |
+| 134 | 2026-12-03 | [Identifying available datasets](Day-134-2026-12-03.md) |
+| 135 | 2026-12-04 | [Reviewing data fields](Day-135-2026-12-04.md) |
+| 136 | 2026-12-05 | [Importing project data](Day-136-2026-12-05.md) |
+| 137 | 2026-12-07 | [Cleaning track metadata](Day-137-2026-12-07.md) |
+| 138 | 2026-12-08 | [Handling duplicates](Day-138-2026-12-08.md) |
+| 139 | 2026-12-09 | [Checking missing values](Day-139-2026-12-09.md) |
+| 140 | 2026-12-10 | [Artist-level aggregation](Day-140-2026-12-10.md) |
+| 141 | 2026-12-11 | [Track-level aggregation](Day-141-2026-12-11.md) |
+| 142 | 2026-12-12 | [Genre-level aggregation](Day-142-2026-12-12.md) |
+| 143 | 2026-12-14 | [Listening trend preparation](Day-143-2026-12-14.md) |
+| 144 | 2026-12-15 | [Defining KPI cards](Day-144-2026-12-15.md) |
+| 145 | 2026-12-16 | [Designing dashboard wireframe](Day-145-2026-12-16.md) |
+| 146 | 2026-12-17 | [Choosing chart types](Day-146-2026-12-17.md) |
+| 147 | 2026-12-18 | [Building overview page](Day-147-2026-12-18.md) |
+| 148 | 2026-12-19 | [Building top artists view](Day-148-2026-12-19.md) |
+| 149 | 2026-12-21 | [Building top tracks view](Day-149-2026-12-21.md) |
+| 150 | 2026-12-22 | [Building genre view](Day-150-2026-12-22.md) |
+| 151 | 2026-12-23 | [Adding filters](Day-151-2026-12-23.md) |
+| 152 | 2026-12-24 | [Improving layout consistency](Day-152-2026-12-24.md) |
+| 153 | 2026-12-25 | [Testing calculated values](Day-153-2026-12-25.md) |
+| 154 | 2026-12-26 | [Checking filter behavior](Day-154-2026-12-26.md) |
+| 155 | 2026-12-28 | [Writing project documentation](Day-155-2026-12-28.md) |
+| 156 | 2026-12-29 | [Preparing screenshots and presentation](Day-156-2026-12-29.md) |
+| 157 | 2026-12-30 | [Final review and reflection](Day-157-2026-12-30.md) |
+| 158 | 2026-12-31 | [Project scope and requirements](Day-158-2026-12-31.md) |
